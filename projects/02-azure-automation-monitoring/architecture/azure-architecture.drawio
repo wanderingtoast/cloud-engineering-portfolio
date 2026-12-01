@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="1rHIM75fpZdx_TQKsTyg">
+    <mxGraphModel dx="2876" dy="2295" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=top;fontSize=18;" value="&lt;strong&gt;Azure Resource Group&lt;/strong&gt;&lt;br&gt;rg-portfolio-monitoring-lab&lt;br&gt;Sweden Central" vertex="1">
+          <mxGeometry height="1045" width="1650" x="-220" y="-15" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;strong style=&quot;&quot;&gt;Virtual Network (VNet)&lt;/strong&gt;&lt;br&gt;vnet-portfolio-monitoring-lab&lt;br&gt;10.20.0.0/16&lt;/font&gt;" vertex="1">
+          <mxGeometry height="905" width="830" x="-170" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;verticalAlign=top;fillColor=#cdeb8b;strokeColor=#36393d;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong style=&quot;&quot;&gt;Private Subnet&lt;/strong&gt;&lt;br&gt;snet-vm&lt;br&gt;10.20.1.0/24&lt;/font&gt;" vertex="1">
+          <mxGeometry height="790" width="740" x="-130" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-7" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/azure/1/Network_Security_Group.svg;labelPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Network Security Group (NSG)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;nsg-portfolio-monitoring-lab&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Subnet-level traffic filtering&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Default security rules&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="148.38" x="850" y="466.35" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-47" edge="1" parent="1" source="_lY4zRhuozgfszHVt8Vc-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.85;exitY=-0.01;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.583;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;dashed=1;" target="_lY4zRhuozgfszHVt8Vc-15">
+          <mxGeometry relative="1" x="0.0195" as="geometry">
+            <Array as="points">
+              <mxPoint x="71.9" y="460" />
+              <mxPoint x="1274.1" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-48" connectable="0" parent="_lY4zRhuozgfszHVt8Vc-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;DCR association&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1161" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-8" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/VM_Linux.svg;points=[[0.497,0,0],[0.51,1,0],[0,0.402,0],[1,0.404,0],[0.982,0.017,0],[0.84,1,0],[0.18,1,0],[0.018,0.014,0]];labelPerimeter=1;labelBackgroundColor=#cdeb8b;labelBorderColor=#36393d;" value="&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Linux Virtual Machine&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;vm-portfolio-lab&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Ubuntu 24.04 LTS&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Standard B2ls v2&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Private IP: 10.20.1.4&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;32 GB Standard SSD&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;System-assigned managed identity&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="152.17" x="-49.879999999999995" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-31" edge="1" parent="1" source="_lY4zRhuozgfszHVt8Vc-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="_lY4zRhuozgfszHVt8Vc-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-32" connectable="0" parent="_lY4zRhuozgfszHVt8Vc-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Public IP association&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.087" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-10" parent="1" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.vpc_nat_gateway;fillColor=#F58536;gradientColor=none;labelPerimeter=1;strokeColor=default;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;NAT Gateway&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;nat-portfolio-monitoring-lab&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Standard SKU&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Outbound Internet Access&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="140" x="840" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-13" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/WHCompare_Servers___Web_Hosting-2845/dedicated-ip-address-1011.svg;labelPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Public IP Address&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;pip-nat-portfolio-monitoring-lab&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Standard SKU&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Static IPv4&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="1210" y="152.5" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-14" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/analytics/Log_Analytics_Workspaces.svg;points=[[0.5,0.03,0],[0.5,1,0],[0,0.5,0],[0.97,0.5,0],[0.88,0.083,0],[0.005,0.985,0]];labelPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Log Analytics Workspace&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;law-portfolio-monitoring-lab&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Retention: 30 days&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Daily ingestion quota: 0.5 GB&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="103.3" width="103.3" x="1216.7" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-15" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/other/Data_Collection_Rules.svg;points=[[0.583,0,0],[0.583,1,0],[0.01,0.5,0],[1,0.501,0],[0.995,0.013,0],[0.995,0.987,0],[0.171,0.987,0],[0.003,0.118,0]];labelPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Data Collection Rule (DCR)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;dcr-portfolio-monitoring-lab&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;CPU, Memory and Disk&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Sampling interval: 60 seconds&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.31" width="110" x="1210" y="466.35" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-49" edge="1" parent="1" source="_lY4zRhuozgfszHVt8Vc-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;" target="_lY4zRhuozgfszHVt8Vc-14">
+          <mxGeometry relative="1" x="-0.0328" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="740" />
+              <mxPoint x="850" y="811.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-50" connectable="0" parent="_lY4zRhuozgfszHVt8Vc-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Heartbeat + performance logs&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4131" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-16" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/management_governance/Monitor.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.501,0],[0.87,0.163,0],[0.837,0.87,0],[0.163,0.87,0],[0.153,0.14,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Azure Monitor Agent (AMA)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Linux VM Extension&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Uses VM&#39;s managed identity&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="163.26" width="163.26" x="320" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-18" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/NetworkInterfaceCard.svg;points=[[0.447,0,0],[0.447,1,0],[0,0.5,0],[0.994,0.427,0],[0.994,0.078,0],[0.894,1,0],[0,1,0],[0,0,0]];labelPerimeter=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Network Interface (NIC)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;nic-portfolio-monitoring-lab&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Dynamic private IP: 10.20.1.4&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;No public IP&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="168.62" width="148.38" x="-49.88" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-24" edge="1" parent="1" source="_lY4zRhuozgfszHVt8Vc-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.143;entryY=0.627;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=none;startFill=0;shape=wire;dashed=1;endArrow=none;endFill=0;" target="_lY4zRhuozgfszHVt8Vc-6">
+          <mxGeometry relative="1" x="-0.0032" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-26" connectable="0" parent="_lY4zRhuozgfszHVt8Vc-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;NIC attachment&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1977" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-34" edge="1" parent="1" source="_lY4zRhuozgfszHVt8Vc-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.995;entryY=0.52;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="_lY4zRhuozgfszHVt8Vc-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="606.5" y="566.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-39" connectable="0" parent="_lY4zRhuozgfszHVt8Vc-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Subnet association&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1535" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-35" edge="1" parent="1" source="_lY4zRhuozgfszHVt8Vc-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.986;entryY=0.083;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="_lY4zRhuozgfszHVt8Vc-6">
+          <mxGeometry relative="1" x="0.0393" as="geometry" />
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-38" connectable="0" parent="_lY4zRhuozgfszHVt8Vc-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;NAT association&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1051" y="1" as="geometry">
+            <mxPoint x="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-42" edge="1" parent="1" source="_lY4zRhuozgfszHVt8Vc-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.004;entryY=0.599;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="_lY4zRhuozgfszHVt8Vc-16">
+          <mxGeometry relative="1" x="-0.0316" as="geometry">
+            <Array as="points">
+              <mxPoint x="211.1" y="720" />
+              <mxPoint x="211.1" y="717.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_lY4zRhuozgfszHVt8Vc-44" connectable="0" parent="_lY4zRhuozgfszHVt8Vc-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;VM extension&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0156" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,18 @@
+# Azure Infrastructure Automation & Monitoring
+# Example Terraform variable configuration
+#
+# Copy this file to terraform.tfvars before deployment.
+# Replace the subscription ID placeholder with your own value.
+# Never commit terraform.tfvars to version control.
+
+# Azure subscription
+subscription_id = "YOUR-AZURE-SUBSCRIPTION-ID"
+
+# Deployment configuration
+location     = "swedencentral"
+project_name = "portfolio-monitoring"
+environment  = "lab"
+
+# Monthly budget reference in GBP
+# This value does not enforce a spending limit.
+monthly_budget_gbp = 10

@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Verified Azure infrastructure automation, secure networking and operational monitoring using Terraform.">
+    <title>Azure Infrastructure Automation &amp; Monitoring | Infrastructure Engineering</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../../case-study.css">
+</head>
+
+<body>
+
+    <header class="nav wrap">
+        <a class="logo" href="../../index.html#work">
+            <span class="logo-mark">&#9672;</span>
+            INFRA<span class="accent">/</span>ENGINEER
+        </a>
+
+        <nav aria-label="Project navigation">
+            <a href="../../index.html#work">All projects</a>
+            <a href="#architecture">Architecture</a>
+            <a href="#implementation">Implementation</a>
+            <a href="#monitoring">Monitoring</a>
+            <a href="#evidence">Evidence</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Project introduction -->
+
+        <section class="case-hero wrap">
+
+            <a class="back-link" href="../../index.html#work">
+                &larr; Back to selected projects
+            </a>
+
+            <p class="overline">
+                AZURE &middot; TERRAFORM / TECHNICAL CASE STUDY
+            </p>
+
+            <h1>Secure Azure Infrastructure Automation &amp; Monitoring</h1>
+
+            <p class="lead">
+                A Terraform-managed Azure infrastructure deployment
+                featuring private Linux compute, controlled outbound
+                connectivity, network security, managed identity and
+                verified operational monitoring using Azure Monitor
+                and Log Analytics.
+            </p>
+
+            <div class="status-line">
+                DEPLOYED &middot; VALIDATED &middot; DECOMMISSIONED
+            </div>
+
+            <div class="case-actions">
+
+                <a class="button primary"
+                    href="https://github.com/wanderingtoast/cloud-engineering-portfolio/tree/main/projects/02-azure-automation-monitoring"
+                    target="_blank" rel="noopener noreferrer">
+                    Explore project source &#8599;
+                </a>
+
+                <a class="button secondary"
+                    href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/README.md"
+                    target="_blank" rel="noopener noreferrer">
+                    Read technical documentation &#8599;
+                </a>
+
+            </div>
+
+            <div class="case-facts">
+
+                <div>
+                    <small>TERRAFORM-MANAGED OBJECTS</small>
+                    <strong>15</strong>
+                </div>
+
+                <div>
+                    <small>PERFORMANCE SAMPLES</small>
+                    <strong>377</strong>
+                </div>
+
+                <div>
+                    <small>HEARTBEAT RECORDS</small>
+                    <strong>30</strong>
+                </div>
+
+                <div>
+                    <small>ESTIMATED FOUR-HOUR COST</small>
+                    <strong>&pound;1.47</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Architecture -->
+
+        <section id="architecture" class="case-section wrap">
+
+            <p class="overline">01 / ARCHITECTURE</p>
+
+            <h2>Designed with <em>clear security boundaries.</em></h2>
+
+            <p class="case-description">
+                The infrastructure was deployed in Azure Sweden Central.
+                A private virtual machine operates within a dedicated
+                subnet, with network security controls and explicit
+                outbound internet connectivity through an Azure NAT Gateway.
+            </p>
+
+            <div class="case-diagram">
+
+                <div class="case-diagram-label">
+                    DEPLOYED AZURE ARCHITECTURE &middot; TERRAFORM MANAGED
+                </div>
+
+                <a href="../02-azure-automation-monitoring/architecture/azure-architecture.png"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <img class="azure-architecture-image"
+                        src="../02-azure-automation-monitoring/architecture/azure-architecture.png"
+                        alt="Azure infrastructure architecture showing private networking, Linux virtual machine, NAT Gateway, network security and Azure Monitor">
+
+                </a>
+
+                <p>
+                    Select the architecture diagram to view it at full size.
+                </p>
+
+            </div>
+
+            <div class="case-facts">
+
+                <div>
+                    <small>AZURE REGION</small>
+                    <strong>Sweden Central</strong>
+                </div>
+
+                <div>
+                    <small>VIRTUAL NETWORK</small>
+                    <strong>10.20.0.0/16</strong>
+                </div>
+
+                <div>
+                    <small>PRIVATE SUBNET</small>
+                    <strong>10.20.1.0/24</strong>
+                </div>
+
+                <div>
+                    <small>VIRTUAL MACHINE</small>
+                    <strong>Standard B2ls v2</strong>
+                </div>
+
+                <div>
+                    <small>OPERATING SYSTEM</small>
+                    <strong>Ubuntu 24.04 LTS</strong>
+                </div>
+
+                <div>
+                    <small>COMPUTE CAPACITY</small>
+                    <strong>2 vCPUs / 4 GiB RAM</strong>
+                </div>
+
+                <div>
+                    <small>OS STORAGE</small>
+                    <strong>32 GB Standard SSD</strong>
+                </div>
+
+                <div>
+                    <small>INFRASTRUCTURE AS CODE</small>
+                    <strong>Terraform / AzureRM</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Infrastructure implementation -->
+
+        <section id="implementation" class="case-section wrap">
+
+            <p class="overline">02 / IMPLEMENTATION</p>
+
+            <h2>Infrastructure delivered through <em>automation.</em></h2>
+
+            <p class="case-description">
+                The infrastructure was provisioned using Terraform
+                with the AzureRM provider. Configuration was organised
+                into separate files for networking, compute, monitoring,
+                variables and outputs.
+            </p>
+
+            <p class="case-description">
+                Terraform successfully provisioned 15 managed resources
+                and associations, including the resource group, virtual
+                network, subnet, network security group, NAT Gateway,
+                public IP, network interface, Linux virtual machine,
+                Log Analytics Workspace, Azure Monitor Agent extension
+                and Data Collection Rule.
+            </p>
+
+            <div class="case-file-grid">
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/tree/main/projects/02-azure-automation-monitoring/terraform"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>01 / INFRASTRUCTURE AS CODE</span>
+                    <strong>Terraform Configuration</strong>
+                    <small>Networking, compute and monitoring &#8599;</small>
+
+                </a>
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/docs/deployment-guide.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>02 / DEPLOYMENT</span>
+                    <strong>Deployment Guide</strong>
+                    <small>Prerequisites, deployment and cleanup &#8599;</small>
+
+                </a>
+
+            </div>
+
+            <div class="case-callout">
+
+                <strong>Verified infrastructure deployment</strong>
+
+                <p>
+                    Terraform completed the deployment successfully.
+                    The virtual machine reached a running state,
+                    outbound connectivity was verified, and operational
+                    monitoring data was collected in Log Analytics.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Security and networking -->
+
+        <section id="security" class="case-section wrap">
+
+            <p class="overline">03 / SECURITY AND NETWORKING</p>
+
+            <h2>Private compute with <em>controlled connectivity.</em></h2>
+
+            <p class="case-description">
+                The virtual machine was deployed without a directly
+                assigned public IP address. Default outbound access
+                was disabled at subnet level, with outbound internet
+                connectivity provided explicitly through the NAT Gateway.
+            </p>
+
+            <div class="case-facts">
+
+                <div>
+                    <small>PUBLIC VM IP</small>
+                    <strong>None</strong>
+                </div>
+
+                <div>
+                    <small>NETWORK SECURITY</small>
+                    <strong>Subnet-associated NSG</strong>
+                </div>
+
+                <div>
+                    <small>OUTBOUND CONNECTIVITY</small>
+                    <strong>Azure NAT Gateway</strong>
+                </div>
+
+                <div>
+                    <small>IDENTITY</small>
+                    <strong>System-assigned managed identity</strong>
+                </div>
+
+                <div>
+                    <small>AUTHENTICATION</small>
+                    <strong>SSH public key</strong>
+                </div>
+
+                <div>
+                    <small>PASSWORD AUTHENTICATION</small>
+                    <strong>Disabled</strong>
+                </div>
+
+                <div>
+                    <small>ADMINISTRATIVE VALIDATION</small>
+                    <strong>Azure Run Command</strong>
+                </div>
+
+                <div>
+                    <small>DEFAULT OUTBOUND ACCESS</small>
+                    <strong>Disabled</strong>
+                </div>
+
+            </div>
+
+            <div class="case-callout">
+
+                <strong>Outbound connectivity validation</strong>
+
+                <p>
+                    Azure Run Command confirmed successful outbound
+                    HTTPS connectivity with an HTTP 200 response.
+                    The observed outbound public IP matched the
+                    public IP associated with the NAT Gateway.
+                    No public SSH access was required.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Operational monitoring -->
+
+        <section id="monitoring" class="case-section wrap">
+
+            <p class="overline">04 / MONITORING AND VALIDATION</p>
+
+            <h2>Operational visibility through <em>verified telemetry.</em></h2>
+
+            <p class="case-description">
+                Azure Monitor Agent was installed on the Linux virtual
+                machine and configured to use its system-assigned
+                managed identity. A Data Collection Rule defined
+                performance data collection and delivery to the
+                Log Analytics Workspace.
+            </p>
+
+            <div class="case-facts">
+
+                <div>
+                    <small>COLLECTION INTERVAL</small>
+                    <strong>60 seconds</strong>
+                </div>
+
+                <div>
+                    <small>LOG RETENTION</small>
+                    <strong>30 days</strong>
+                </div>
+
+                <div>
+                    <small>DAILY INGESTION QUOTA</small>
+                    <strong>0.5 GB</strong>
+                </div>
+
+                <div>
+                    <small>QUERY LANGUAGE</small>
+                    <strong>Kusto Query Language</strong>
+                </div>
+
+            </div>
+
+            <h3>Verified monitoring results</h3>
+
+            <p class="case-description">
+                Azure Log Analytics queries confirmed heartbeat
+                records and performance data within the final
+                30-minute validation window.
+            </p>
+
+            <div class="case-facts">
+
+                <div>
+                    <small>HEARTBEAT RECORDS</small>
+                    <strong>30</strong>
+                </div>
+
+                <div>
+                    <small>CPU PERFORMANCE SAMPLES</small>
+                    <strong>87</strong>
+                </div>
+
+                <div>
+                    <small>MEMORY PERFORMANCE SAMPLES</small>
+                    <strong>29</strong>
+                </div>
+
+                <div>
+                    <small>DISK PERFORMANCE SAMPLES</small>
+                    <strong>261</strong>
+                </div>
+
+            </div>
+
+            <div class="case-callout">
+
+                <strong>Monitoring validation outcome</strong>
+
+                <p>
+                    A total of 377 performance samples were recorded
+                    across CPU utilisation, memory utilisation and
+                    logical disk free space. These values represent
+                    collected records rather than utilisation percentages.
+                    Heartbeat data independently confirmed agent communication
+                    with the Log Analytics Workspace.
+                </p>
+
+            </div>
+
+            <div class="case-file-grid">
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/terraform/monitoring.tf"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>01 / MONITORING CONFIGURATION</span>
+                    <strong>monitoring.tf</strong>
+                    <small>Azure Monitor, Log Analytics and DCR &#8599;</small>
+
+                </a>
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/docs/monitoring-validation.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>02 / OPERATIONAL VALIDATION</span>
+                    <strong>Monitoring Validation</strong>
+                    <small>Configuration, KQL queries and results &#8599;</small>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Troubleshooting -->
+
+        <section id="troubleshooting" class="case-section wrap">
+
+            <p class="overline">05 / TECHNICAL TROUBLESHOOTING</p>
+
+            <h2>From deployment restrictions <em>to successful delivery.</em></h2>
+
+            <p class="case-description">
+                The project encountered regional resource restrictions,
+                virtual machine availability limitations and Azure
+                Free Trial subscription constraints.
+            </p>
+
+            <p class="case-description">
+                Rather than upgrading the subscription, alternative
+                regions and virtual machine configurations were
+                investigated using Azure CLI availability checks,
+                quota checks, ARM template validation and Terraform
+                execution plan reviews.
+            </p>
+
+            <div class="case-callout">
+
+                <strong>Engineering problem-solving</strong>
+
+                <p>
+                    Initial deployment attempts in UK South and
+                    West Europe encountered resource availability
+                    and subscription-related restrictions.
+                    The configuration was subsequently adapted
+                    for Sweden Central, where the infrastructure
+                    was successfully deployed and validated.
+                </p>
+
+            </div>
+
+            <div class="case-file-grid">
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/docs/troubleshooting.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>01 / TECHNICAL INVESTIGATION</span>
+                    <strong>Troubleshooting Documentation</strong>
+                    <small>Challenges, diagnostics and resolutions &#8599;</small>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Deployment evidence -->
+
+        <section id="evidence" class="case-section wrap">
+
+            <p class="overline">06 / DEPLOYMENT EVIDENCE</p>
+
+            <h2>Documented and <em>verified engineering outcomes.</em></h2>
+
+            <p class="case-description">
+                The following screenshots were collected during the
+                Azure deployment, operational validation and cleanup.
+                Select any image to inspect the full-size evidence.
+            </p>
+
+            <div class="azure-evidence-grid">
+
+                <article class="azure-evidence-card">
+
+                    <a href="../02-azure-automation-monitoring/evidence/01-azure-resource-group-deployment.png"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="../02-azure-automation-monitoring/evidence/01-azure-resource-group-deployment.png"
+                            alt="Azure resource group showing deployed infrastructure"
+                            loading="lazy">
+
+                    </a>
+
+                    <h3>01 / Infrastructure deployment</h3>
+
+                    <p>
+                        Azure resource group containing the successfully
+                        deployed infrastructure.
+                    </p>
+
+                </article>
+
+                <article class="azure-evidence-card">
+
+                    <a href="../02-azure-automation-monitoring/evidence/02-azure-virtual-machine-running.png"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="../02-azure-automation-monitoring/evidence/02-azure-virtual-machine-running.png"
+                            alt="Azure Linux virtual machine in a running state"
+                            loading="lazy">
+
+                    </a>
+
+                    <h3>02 / Virtual machine validation</h3>
+
+                    <p>
+                        Confirmation of the running Linux virtual
+                        machine and its deployed configuration.
+                    </p>
+
+                </article>
+
+                <article class="azure-evidence-card">
+
+                    <a href="../02-azure-automation-monitoring/evidence/03-azure-nat-gateway.png"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="../02-azure-automation-monitoring/evidence/03-azure-nat-gateway.png"
+                            alt="Azure NAT Gateway configuration"
+                            loading="lazy">
+
+                    </a>
+
+                    <h3>03 / NAT Gateway</h3>
+
+                    <p>
+                        Dedicated outbound connectivity for the
+                        private workload subnet.
+                    </p>
+
+                </article>
+
+                <article class="azure-evidence-card">
+
+                    <a href="../02-azure-automation-monitoring/evidence/04-azure-monitor-agent.png"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="../02-azure-automation-monitoring/evidence/04-azure-monitor-agent.png"
+                            alt="Azure Monitor Agent extension provisioning status"
+                            loading="lazy">
+
+                    </a>
+
+                    <h3>04 / Azure Monitor Agent</h3>
+
+                    <p>
+                        Successful provisioning of the Linux
+                        monitoring agent extension.
+                    </p>
+
+                </article>
+
+                <article class="azure-evidence-card">
+
+                    <a href="../02-azure-automation-monitoring/evidence/05-azure-data-collection-rule.png"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="../02-azure-automation-monitoring/evidence/05-azure-data-collection-rule.png"
+                            alt="Azure Data Collection Rule configuration"
+                            loading="lazy">
+
+                    </a>
+
+                    <h3>05 / Data Collection Rule</h3>
+
+                    <p>
+                        Monitoring configuration defining the
+                        collection and destination of performance data.
+                    </p>
+
+                </article>
+
+                <article class="azure-evidence-card">
+
+                    <a href="../02-azure-automation-monitoring/evidence/06-azure-log-analytics-heartbeat.png"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="../02-azure-automation-monitoring/evidence/06-azure-log-analytics-heartbeat.png"
+                            alt="Log Analytics KQL query returning 30 heartbeat records"
+                            loading="lazy">
+
+                    </a>
+
+                    <h3>06 / Heartbeat validation</h3>
+
+                    <p>
+                        Log Analytics query confirming 30 heartbeat
+                        records within the validation window.
+                    </p>
+
+                </article>
+
+                <article class="azure-evidence-card">
+
+                    <a href="../02-azure-automation-monitoring/evidence/07-azure-log-analytics-performance.png"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="../02-azure-automation-monitoring/evidence/07-azure-log-analytics-performance.png"
+                            alt="Log Analytics KQL query returning CPU, memory and disk performance records"
+                            loading="lazy">
+
+                    </a>
+
+                    <h3>07 / Performance validation</h3>
+
+                    <p>
+                        Confirmation of 377 collected performance
+                        samples across three counter categories.
+                    </p>
+
+                </article>
+
+                <article class="azure-evidence-card">
+
+                    <a href="../02-azure-automation-monitoring/evidence/08-azure-infrastructure-cleanup.png"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="../02-azure-automation-monitoring/evidence/08-azure-infrastructure-cleanup.png"
+                            alt="Azure infrastructure cleanup verification"
+                            loading="lazy">
+
+                    </a>
+
+                    <h3>08 / Infrastructure cleanup</h3>
+
+                    <p>
+                        Verification that temporary infrastructure
+                        was removed following successful validation.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Cost management -->
+
+        <section id="cost-management" class="case-section wrap">
+
+            <p class="overline">07 / COST MANAGEMENT</p>
+
+            <h2>Financial awareness throughout <em>the infrastructure lifecycle.</em></h2>
+
+            <p class="case-description">
+                Cost management was incorporated into resource
+                selection, deployment planning, monitoring configuration
+                and infrastructure decommissioning.
+            </p>
+
+            <div class="case-facts">
+
+                <div>
+                    <small>MONTHLY BUDGET</small>
+                    <strong>&pound;10</strong>
+                </div>
+
+                <div>
+                    <small>BUDGET ALERT THRESHOLDS</small>
+                    <strong>50% / 80% / 100%</strong>
+                </div>
+
+                <div>
+                    <small>ESTIMATED FOUR-HOUR COST</small>
+                    <strong>&pound;1.47</strong>
+                </div>
+
+                <div>
+                    <small>MANAGED OBJECTS DESTROYED</small>
+                    <strong>15 of 15</strong>
+                </div>
+
+            </div>
+
+            <div class="case-callout">
+
+                <strong>Responsible infrastructure lifecycle management</strong>
+
+                <p>
+                    Following successful deployment and validation,
+                    all Terraform-managed infrastructure was destroyed.
+                    An additional Azure-created Network Watcher resource
+                    group was identified and removed separately.
+                    Final verification confirmed an empty Terraform
+                    state and no remaining listed Azure resources.
+                </p>
+
+                <p>
+                    The four-hour cost figure is a planning estimate,
+                    not a confirmed billing amount. Budget alerts
+                    and monitoring ingestion quotas do not guarantee
+                    a fixed spending limit.
+                </p>
+
+            </div>
+
+            <div class="case-file-grid">
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/docs/cost-management.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>01 / FINANCIAL MANAGEMENT</span>
+                    <strong>Cost Management Documentation</strong>
+                    <small>Pricing estimates, controls and cleanup &#8599;</small>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Technical documentation -->
+
+        <section id="documentation" class="case-section wrap">
+
+            <p class="overline">08 / TECHNICAL DOCUMENTATION</p>
+
+            <h2>Transparent and <em>reproducible engineering.</em></h2>
+
+            <p class="case-description">
+                The project includes detailed technical documentation,
+                infrastructure configuration, architecture files and
+                deployment evidence to support independent review.
+            </p>
+
+            <div class="case-file-grid">
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/README.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>01 / PROJECT OVERVIEW</span>
+                    <strong>Project README</strong>
+                    <small>Architecture, objectives and outcomes &#8599;</small>
+
+                </a>
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/docs/deployment-guide.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>02 / DEPLOYMENT</span>
+                    <strong>Deployment Guide</strong>
+                    <small>Reproducible infrastructure instructions &#8599;</small>
+
+                </a>
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/docs/troubleshooting.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>03 / TROUBLESHOOTING</span>
+                    <strong>Technical Troubleshooting</strong>
+                    <small>Investigation and resolution methodology &#8599;</small>
+
+                </a>
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/docs/monitoring-validation.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>04 / MONITORING</span>
+                    <strong>Monitoring Validation</strong>
+                    <small>KQL queries and operational results &#8599;</small>
+
+                </a>
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/02-azure-automation-monitoring/docs/cost-management.md"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>05 / COST MANAGEMENT</span>
+                    <strong>Cost Management</strong>
+                    <small>Financial planning and resource lifecycle &#8599;</small>
+
+                </a>
+
+                <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/tree/main/projects/02-azure-automation-monitoring/architecture"
+                    target="_blank" rel="noopener noreferrer">
+
+                    <span>06 / ARCHITECTURE</span>
+                    <strong>Architecture Source Files</strong>
+                    <small>Editable Draw.io diagram and PNG &#8599;</small>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Future enhancements -->
+
+        <section class="case-section wrap">
+
+            <p class="overline">09 / NEXT STEPS</p>
+
+            <h2>From verified infrastructure <em>to advanced cloud engineering.</em></h2>
+
+            <p class="case-description">
+                This project was designed and implemented as a
+                non-production cloud engineering lab to demonstrate
+                practical skills in infrastructure automation,
+                secure networking, monitoring, troubleshooting
+                and cost management.
+            </p>
+
+            <div class="case-callout">
+
+                <strong>Potential future enhancements</strong>
+
+                <p>
+                    Future implementations could introduce automated
+                    monitoring alerts, action groups, custom dashboards,
+                    Terraform-managed budgets, remote state management
+                    and CI/CD infrastructure validation.
+                    These capabilities were not implemented as part
+                    of the current project.
+                </p>
+
+            </div>
+
+            <div class="case-actions">
+
+                <a class="button primary" href="../../index.html#work">
+                    Explore other projects &#8599;
+                </a>
+
+                <a class="button secondary"
+                    href="https://github.com/wanderingtoast/cloud-engineering-portfolio/tree/main/projects/02-azure-automation-monitoring"
+                    target="_blank" rel="noopener noreferrer">
+                    Explore Azure project source &#8599;
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Portfolio footer -->
+
+    <footer class="footer wrap">
+
+        <span>Cloud &amp; Infrastructure Engineering</span>
+
+        <span>TRANSPARENT STATUS &middot; REPRODUCIBLE WORK</span>
+
+        <a href="../../index.html">HOME &uarr;</a>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="AWS Cloud Infrastructure technical portfolio case study">
+    <title>AWS Cloud Infrastructure | Infrastructure Engineering</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../../case-study.css">
+</head>
+
+<body>
+    <header class="nav wrap"><a class="logo" href="../../index.html#work"><span class="logo-mark">&#9672;</span> INFRA<span
+                class="accent">/</span>ENGINEER</a>
+        <nav aria-label="Project navigation"><a href="../../index.html#work">All projects</a><a
+                href="#architecture">Architecture</a><a href="#implementation">Implementation</a></nav>
+    </header>
+    <main>
+        <section class="case-hero wrap"><a class="back-link" href="../../index.html#work">&larr; Back to selected
+                projects</a>
+            <p class="overline">AWS &middot; TERRAFORM / TECHNICAL CASE STUDY</p>
+            <h1>Secure AWS infrastructure deployed and validated using Terraform</h1>
+
+            <p class="lead">
+                A three-tier AWS network architecture deployed using Terraform,
+                featuring an isolated VPC, a public web subnet, private application
+                and database subnets, and tightly controlled security group rules.
+                An Amazon Linux 2023 EC2 instance hosts an Nginx web server,
+                with automated infrastructure and HTTP validation using PowerShell.
+            </p>
+            <div class="status-line">
+                AWS DEPLOYMENT VERIFIED · AUTOMATED VALIDATION PASSED
+            </div>
+
+            <div class="case-actions">
+                <a class="button primary"
+                    href="https://github.com/wanderingtoast/cloud-engineering-portfolio/tree/main/projects/01-infrastructure-automation">
+                    View Terraform source ↗
+                </a>
+
+                <a class="button secondary"
+                    href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/01-infrastructure-automation/scripts/Test-AWSInfrastructure.ps1">
+                    View validation script ↗
+                </a>
+            </div>
+
+        </section>
+        <section id="architecture" class="case-section wrap">
+            <p class="overline">01 / ARCHITECTURE</p>
+            <h2>Designed with <em>clear boundaries.</em></h2>
+
+<div class="case-diagram">
+    <div class="case-diagram-label">
+        DEPLOYED AWS NETWORK ARCHITECTURE · TERRAFORM MANAGED
+    </div>
+
+    <div class="case-flow">
+        <div>Internet / Client</div>
+        <span>↓</span>
+
+        <div>Internet Gateway</div>
+        <span>↓</span>
+
+        <div>Public Web Subnet · 10.0.1.0/24</div>
+        <span>↓ TCP 8080</span>
+
+        <div>Private Application Subnet · 10.0.2.0/24</div>
+        <span>↓ TCP 5432</span>
+
+        <div>Private Database Subnet · 10.0.3.0/24</div>
+    </div>
+
+    <p>
+        VPC: 10.0.0.0/16 · Amazon Linux 2023 EC2 running Nginx
+        · Security-group-restricted tier communication
+        · No default internet routes for application or database subnets
+    </p>
+</div>
+
+
+<div class="case-facts">
+    <div>
+        <small>NETWORK / VPC</small>
+        <strong>10.0.0.0/16</strong>
+    </div>
+
+    <div>
+        <small>PUBLIC WEB SUBNET</small>
+        <strong>10.0.1.0/24</strong>
+    </div>
+
+    <div>
+        <small>PRIVATE APPLICATION SUBNET</small>
+        <strong>10.0.2.0/24</strong>
+    </div>
+
+    <div>
+        <small>PRIVATE DATABASE SUBNET</small>
+        <strong>10.0.3.0/24</strong>
+    </div>
+
+    <div>
+        <small>INFRASTRUCTURE AS CODE</small>
+        <strong>Terraform / AWS</strong>
+    </div>
+</div>
+
+        </section>
+
+<section id="implementation" class="case-section wrap">
+    <p class="overline">02 / IMPLEMENTATION</p>
+    <h2>Explore the <em>working files.</em></h2>
+
+    <p class="case-description">
+        This AWS infrastructure was deployed using Terraform and
+        validated using PowerShell 7 and AWS CLI. The implementation
+        includes a three-tier VPC network, an internet gateway,
+        route tables, least-privilege security groups, and an
+        Amazon Linux 2023 EC2 instance running Nginx.
+
+        Automated validation confirms the deployed network
+        configuration, EC2 instance settings, security controls,
+        HTTP availability, and expected website content.
+    </p>
+
+    <div class="case-file-grid">
+
+        <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/tree/main/projects/01-infrastructure-automation/terraform"
+           target="_blank" rel="noopener noreferrer">
+            <span>01 / INFRASTRUCTURE AS CODE</span>
+            <strong>Terraform Configuration</strong>
+            <small>VPC, networking, security groups and EC2 ↗</small>
+        </a>
+
+        <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/blob/main/projects/01-infrastructure-automation/scripts/Test-AWSInfrastructure.ps1"
+           target="_blank" rel="noopener noreferrer">
+            <span>02 / AUTOMATED VALIDATION</span>
+            <strong>Test-AWSInfrastructure.ps1</strong>
+            <small>PowerShell and AWS CLI infrastructure checks ↗</small>
+        </a>
+
+        <a href="https://github.com/wanderingtoast/cloud-engineering-portfolio/tree/main/projects/01-infrastructure-automation"
+           target="_blank" rel="noopener noreferrer">
+            <span>03 / PROJECT SOURCE</span>
+            <strong>AWS Infrastructure Automation</strong>
+            <small>Explore project files and documentation ↗</small>
+        </a>
+
+    </div>
+
+    <div class="case-callout">
+        <strong>Deployment and validation evidence</strong>
+
+        <p>
+            The AWS infrastructure was successfully deployed
+            and validated in a live AWS lab account.
+            Terraform reported no configuration drift, and
+            automated PowerShell checks confirmed the VPC,
+            subnets, routing, security group rules, EC2
+            configuration, and IMDSv2 enforcement.
+
+            The Nginx web server returned HTTP 200 and served
+            the expected Cloud Infrastructure Portfolio content.
+
+            Application and database workloads have not yet
+            been deployed. Monitoring and cost outcomes have
+            not been independently verified.
+        </p>
+    </div>
+</section>
+
+
+<section class="case-section wrap">
+    <p class="overline">03 / NEXT STEPS</p>
+
+    <h2>From verified infrastructure <em>to production-ready engineering.</em></h2>
+
+    <p class="case-description">
+        The AWS infrastructure has been successfully deployed
+        using Terraform and verified through automated PowerShell
+        validation. The next phase will focus on extending the
+        architecture, improving operational visibility, and
+        introducing more advanced deployment practices.
+    </p>
+
+    <div class="case-callout">
+        <strong>Planned improvements</strong>
+        <p>
+            Future enhancements include deploying application and
+            database workloads into the existing private subnets,
+            introducing an Application Load Balancer, implementing
+            CloudWatch monitoring and alerting, and integrating
+            Terraform validation into a GitHub Actions CI/CD pipeline.
+        </p>
+    </div>
+
+    <a class="button primary" href="../../index.html#work">
+        Explore other projects ↗
+    </a>
+</section>
+    </main>
+    <footer class="footer wrap"><span>Cloud & Infrastructure Engineering</span><span>TRANSPARENT STATUS &middot; REPRODUCIBLE
+            WORK</span><a href="../../index.html">HOME &uarr;</a></footer>
+</body>
+
+</html>
